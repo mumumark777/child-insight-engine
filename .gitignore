@@ -1,0 +1,6 @@
+# 忽略个人教学日志示例文件（仓库提供的是模板，不包含实际数据）
+knowledge-base/meta/teaching-log.md
+
+# 忽略孩子实际档案
+knowledge-base/facts/*
+!knowledge-base/facts/README.md
