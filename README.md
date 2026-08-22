@@ -1,3 +1,12 @@
+## For Mandarin Teachers
+
+This repository includes an original classroom sample for teachers of Mandarin as a foreign language:
+
+- [Hello, Mia lesson sample](samples/hello-mia/README.md)
+- [Machine-readable lesson data](samples/hello-mia/lesson.json)
+
+The sample is free for non-commercial teaching under its content license. A complete multi-lesson teacher pack and commercial classroom licensing are available separately; this repository does not process payments.
+
 # Child Insight Engine 🧠
 
 > 面向儿童教育工作者的 AI 洞察系统：实时诊断 → 天赋挖掘 → 未来预判 → 元反思

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentLicense": "CC BY-NC 4.0",
+  "sourceDeclaration": "Original lesson content by Mumu / Baize. No third-party picturebook scans, illustrations, full text, or audio are included.",
+  "title": {
+    "hanzi": "你好，米娅！",
+    "pinyin": "Nǐ hǎo, Mǐ yà!",
+    "english": "Hello, Mia!"
+  },
+  "audience": {
+    "role": "Teacher of Mandarin as a foreign language",
+    "learnerAge": "5-8",
+    "learnerLevel": "Beginner",
+    "classFormat": "Small group or whole class"
+  },
+  "durationMinutes": 15,
+  "objectives": [
+    "Students can respond to 你好 with a wave.",
+    "Students can say 我叫 plus a name.",
+    "Students can recognize and use eight lesson words in a guided greeting routine."
+  ],
+  "vocabulary": [
+    {
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "english": "hello"
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "english": "I; me"
+    },
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "english": "to be called"
+    },
+    {
+      "hanzi": "米娅",
+      "pinyin": "Mǐ yà",
+      "english": "Mia"
+    },
+    {
+      "hanzi": "乐乐",
+      "pinyin": "Lè lè",
+      "english": "Lele"
+    },
+    {
+      "hanzi": "豆豆",
+      "pinyin": "Dòu dou",
+      "english": "Doudou"
+    },
+    {
+      "hanzi": "老师",
+      "pinyin": "lǎo shī",
+      "english": "teacher"
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dà jiā",
+      "english": "everyone"
+    }
+  ],
+  "sentencePatterns": [
+    {
+      "hanzi": "你好，___！",
+      "pinyin": "Nǐ hǎo, ___!",
+      "english": "Hello, ___!"
+    },
+    {
+      "hanzi": "我叫___。",
+      "pinyin": "Wǒ jiào ___.",
+      "english": "My name is ___."
+    }
+  ],
+  "lessonSequence": [
+    {
+      "id": "warm-up",
+      "minutes": 2,
+      "teacherAction": "Wave silently, then greet one learner with 你好.",
+      "learnerAction": "Watch, wave back, and listen for the repeated greeting.",
+      "materials": [
+        "None"
+      ]
+    },
+    {
+      "id": "teacher-model",
+      "minutes": 3,
+      "teacherAction": "Model 你好 and 我叫 plus a name with a slow point-to-self gesture.",
+      "learnerAction": "Echo the two patterns as a whole group.",
+      "materials": [
+        "Optional name cards"
+      ]
+    },
+    {
+      "id": "guided-practice",
+      "minutes": 4,
+      "teacherAction": "Show a name card, greet the named character, and invite the class to choose the matching response.",
+      "learnerAction": "Wave, point to self, and repeat the sentence pattern with support.",
+      "materials": [
+        "Optional handwritten name cards"
+      ]
+    },
+    {
+      "id": "speaking-turn",
+      "minutes": 4,
+      "teacherAction": "Invite each learner to choose 你好 or 我叫 plus their preferred name.",
+      "learnerAction": "Take one short speaking turn and respond to one peer.",
+      "materials": [
+        "None"
+      ]
+    },
+    {
+      "id": "closing-review",
+      "minutes": 2,
+      "teacherAction": "Lead one whole-class 大家好 and ask learners to demonstrate the three gestures.",
+      "learnerAction": "Say the closing greeting and show the gestures from memory.",
+      "materials": [
+        "None"
+      ]
+    }
+  ],
+  "tprGestures": [
+    {
+      "word": "你好",
+      "gesture": "Wave with one open hand."
+    },
+    {
+      "word": "我",
+      "gesture": "Point gently to the center of your chest."
+    },
+    {
+      "word": "大家",
+      "gesture": "Open both hands toward the group."
+    }
+  ],
+  "pronunciationNotes": [
+    "Model 你好 naturally as ní hǎo in connected speech, without turning the first lesson into a tone lecture.",
+    "Keep the final name syllable clear and let learners repeat at a comfortable pace."
+  ],
+  "formativeCheck": [
+    "Learner waves or otherwise responds appropriately to 你好.",
+    "Learner points to self when hearing 我.",
+    "Learner completes 我叫 plus a chosen name.",
+    "Learner can join 大家好 with the group."
+  ]
+}
